@@ -1,0 +1,37 @@
+# 定型作業はAIに頼まずスクリプトで自動実行する
+# - サイトのビルド確認（壊れた変更を早く見つける）
+# - Kindle原稿(ebook/)を直したら EPUB を自動で作り直し、成果物として保存する
+name: CI
+
+on:
+  push:
+    branches: [main, "claude/**"]
+  pull_request:
+
+jobs:
+  build-site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+
+  build-ebook:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pandoc
+        run: sudo apt-get update && sudo apt-get install -y pandoc
+      - name: Build EPUB
+        working-directory: ebook
+        run: |
+          pandoc manuscript.md -o sashisuseso.epub --toc --toc-depth=1 --split-level=1 \
+            --epub-cover-image=cover.jpg --css=style.css
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sashisuseso-epub
+          path: ebook/sashisuseso.epub

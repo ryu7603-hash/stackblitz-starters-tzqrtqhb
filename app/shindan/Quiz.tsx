@@ -7,6 +7,7 @@ import EbookBox from "../components/EbookBox";
 import SoyTypeCard from "../components/SoyTypeCard";
 import WaitlistBox from "../components/WaitlistBox";
 import { getSoyType, SoyTypeId } from "../data/soy";
+import ShareButtons from "./ShareButtons";
 
 type Choice = {
   label: string;
@@ -79,6 +80,7 @@ export default function Quiz() {
           いつもの醤油と{type.name}を並べて、同じ料理で食べ比べてみてください。
           違いがいちばんよく分かるのは、冷奴や白いご飯のようなシンプルな料理です。
         </p>
+        <ShareButtons typeName={type.name} />
         <AffiliateBox ids={["starterSet", "kioke"]} />
         <WaitlistBox />
         <EbookBox />
