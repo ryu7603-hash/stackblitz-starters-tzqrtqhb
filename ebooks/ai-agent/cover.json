@@ -1,0 +1,10 @@
+{
+  "title_lines": ["AIに仕事を", "任せる技術"],
+  "subtitle": "非エンジニアのためのAIエージェント入門",
+  "tagline": "どのAIでも使える「任せ方」の型",
+  "author": "しごとAIラボ",
+  "dark": "#1e3a5f",
+  "light": "#eef3f8",
+  "chips": ["目的", "材料", "形式", "確認"],
+  "output": "ai-agent.epub"
+}
