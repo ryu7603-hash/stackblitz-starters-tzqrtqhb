@@ -1,0 +1,46 @@
+feature,area,priority,original,clone,notes
+Sign up: choose plan then account then payment,onboarding,must,yes,no,S02-S04 F01
+Sign in and password reset,auth,must,yes,no,S05
+Monthly subscription plans (Stripe),billing,must,yes,no,S02 monthly only in the original
+Profiles per account (up to 5),profiles,must,yes,no,S06 S07
+Profile picker after sign-in,profiles,must,yes,no,S06 F02
+Home with rows of titles,browse,must,yes,no,S09
+Continue Watching row with progress bars,browse,must,yes,no,F02
+Title detail modal (synopsis / cast / rating / play / my list),browse,must,yes,no,S12
+Series with seasons and episode list,catalog,must,yes,no,S12
+Video player: play / pause / seek / skip 10s / volume / fullscreen,player,must,yes,no,S13
+Adaptive streaming (HLS bitrate ladder),player,must,yes,no,managed video API (Mux / Cloudflare Stream)
+Resume from last position across devices,player,must,yes,no,PlaybackProgress heartbeat
+Next episode autoplay countdown,player,must,yes,no,F04
+Search by title / genre / person,search,must,yes,no,S14 F03
+My List,browse,must,yes,no,S15 F05
+Admin: upload video and manage titles / seasons / episodes,admin,must,no,no,not in the original UI: needed because customers bring their own content
+Signed playback URLs for paid content,security,must,yes,no,
+Subtitles and multiple audio tracks,player,should,yes,no,S13 Audio & Subtitles
+Kids profiles,profiles,should,yes,no,F06
+Maturity rating per profile and title blocking,profiles,should,yes,no,F07
+Profile lock PIN,profiles,should,yes,no,
+Shows / Movies filter and genre browse,browse,should,yes,no,S10
+New & Popular and Top 10 rows,browse,should,yes,no,S11
+Billboard hero with autoplay trailer,browse,should,yes,no,S09
+Ratings (thumbs),browse,should,yes,no,
+Watch history per profile with hide and CSV download,account,should,yes,no,S17
+Remove from Continue Watching,browse,should,yes,no,F09
+Change plan / cancel,billing,should,yes,no,S18 F08
+Concurrent stream limit per plan,billing,should,yes,no,StreamSession
+Plan-based video quality cap,billing,could,yes,no,
+Onboarding taste picker,profiles,could,yes,no,S08
+Simple recommendations (because you watched / same genre),browse,could,yes,no,rules first not ML
+Hover preview on title cards,browse,could,yes,no,
+Skip intro,player,could,yes,no,
+Seek bar thumbnails,player,could,yes,no,
+Subtitle appearance settings,player,could,yes,no,
+Device list and sign out of devices,account,could,yes,no,
+Multi-tenant: brand / catalog / pricing per customer,platform,could,no,no,needed to sell as a platform; promote to must in replica-architect if confirmed
+Netflix catalog (movies / series / games) and its artwork,content,could,yes,skip,licensed content
+Netflix recommendation algorithms and viewing data,browse,could,yes,skip,owned by Netflix
+Offline downloads,player,could,yes,skip,outside the chosen slice (native apps + DRM)
+Studio-grade DRM certification / Open Connect CDN,infra,could,yes,skip,partner deals and infrastructure
+TV apps and device partnerships,platform,could,yes,skip,hardware partner deals
+Household sharing detection / extra members,billing,could,yes,skip,proprietary device and network detection
+Ads tier with ad delivery,billing,could,yes,skip,needs an ad network
