@@ -1,0 +1,45 @@
+feature,area,priority,original,clone,notes
+Terms consent and age gate (18+),onboarding,must,yes,no,S01
+Sign in (Apple / Google),auth,must,yes,no,S02
+Microphone permission with explanation and denied state,onboarding,must,yes,no,S03
+Voice conversation screen,conversation,must,yes,no,S08 F02
+Streaming speech-to-text,conversation,must,yes,no,Japanese
+Streaming LLM reply with persona,conversation,must,yes,no,public API
+Streaming text-to-speech,conversation,must,yes,no,
+End-of-turn detection (pauses vs done talking),conversation,must,yes,no,hard part 1
+Barge-in: stop AI speech when the user talks,conversation,must,no,no,not confirmed in the original; needed for natural talk
+Listening / thinking / speaking states,conversation,must,yes,no,S08
+Echo cancellation and speaker / earphone routing,conversation,must,yes,no,
+Create a character: name / icon / persona / speaking style,character,must,yes,no,S06 F03
+Default voices (4) with preview,voice,must,yes,no,S07 own or licensed TTS voices
+Character list home,character,must,yes,no,S05
+Remember facts across conversations,memory,must,yes,no,F04
+Recover cleanly from an interrupted first-run setup,onboarding,must,yes,no,known bug in App Store reviews
+Privacy disclosure on recording and logs,privacy,must,yes,no,developer reply on reviews
+Not-a-professional notice and crisis help line,safety,must,no,no,
+Backchannel replies (aizuchi) during pauses,conversation,should,yes,no,ITmedia
+Emotion-aware replies,conversation,should,yes,no,
+Speech tempo setting,voice,should,yes,no,App Store
+Conversation history (text),history,should,yes,no,S09 F06
+View and delete memories,memory,should,yes,no,S10
+Paid voice packs (in-app purchase),billing,should,yes,no,S11 F05 licensed voices only
+Subscription for more talk time,billing,should,no,no,cost control for long voice sessions
+Daily talk-time limit on free plan,billing,should,no,no,API cost
+Delete data / delete account,account,should,yes,no,S12 F07 Apple requires account deletion
+Background audio session,conversation,should,yes,no,
+Network drop handling and reconnect,conversation,should,yes,no,
+Moderation of harmful topics,safety,should,no,no,
+Live captions of the conversation,conversation,could,yes,no,
+Web version,platform,could,yes,no,official site offers web chat
+Share a conversation clip to social media,sharing,could,yes,no,FAQ allows sharing
+Official preset characters,character,could,yes,no,own originals only
+Notifications (the AI says hi),engagement,could,no,no,careful with dependence
+Japanese dialect styles (Kansai etc.),character,could,yes,no,own prompts; no impersonation
+Character search / sharing between users,character,could,no,no,
+Usage analytics (latency per turn),ops,could,no,no,
+Cotomo's in-house LLM / STT / TTS tuning and data,ai,could,yes,skip,owned by Starley; use public APIs
+Using Cotomo's outputs for training or prompts,ai,could,yes,skip,prohibited by Cotomo terms
+Voice actor voices and comedian collaborations,voice,could,yes,skip,individual licence deals
+Imitating real people's voices,voice,could,no,skip,needs consent; legal risk
+Cotomo characters / name / logo / tagline,brand,could,yes,skip,owned by Starley
+Counselling or medical advice,safety,could,no,skip,regulated; restricted in the original terms too
