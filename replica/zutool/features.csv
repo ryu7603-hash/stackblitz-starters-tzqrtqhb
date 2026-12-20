@@ -1,0 +1,43 @@
+feature,area,priority,original,clone,notes
+オンボーディング（地点・位置情報・通知の許可）,onboarding,must,S01,no,拒否時の代替（手動で地点選択）
+気圧予報グラフ（1時間ごと・今日〜あさって）,forecast,must,S02,no,
+警戒レベル表示（低下・上昇）,forecast,must,S02,no,算出ルールは自前で決める
+時間別の天気・気温,forecast,must,S02,no,
+10日先までの気圧グラフ,forecast,should,S02,no,元はプレミアム
+週間天気,forecast,could,S11,no,元はプレミアム
+オフライン時のキャッシュ表示,forecast,must,S02,no,
+地点の検索・登録（市区町村単位）,location,must,S13,no,
+複数地点と切り替え,location,must,S13,no,
+現在地の自動取得,location,should,S13,no,
+体調4段階の記録（1時間単位）,log,must,S03,no,
+薬の記録（市販・処方・複数）,log,must,S03 S04,no,
+薬の登録・管理,log,must,S04,no,
+メモ,log,must,S03,no,
+過去の時刻にさかのぼって記録,log,must,S03,no,
+生理の記録と次回予測,log,should,S16,no,
+痛みノート（一覧＋その時刻の天気・気圧）,review,must,S05,no,
+痛みカレンダー,review,should,S06,no,
+月別レポート（痛み回数・服薬回数）,review,should,S07,no,
+記録と気圧の関係の分析（パターン化）,review,could,S08,no,まずは統計で十分。AIは後回し
+頭痛警戒Push通知,notify,must,S14,no,
+登録地点ごとの今日・明日の通知,notify,should,S14,no,
+通知の時刻設定と夜間停止,notify,must,S14,no,
+プライバシー設定（画面に出す項目の切替）,settings,should,S15,no,
+全国マップ,map,could,S09,no,
+地方マップ,map,could,S10,no,
+みんなの痛みナウ（匿名集計）,community,could,S12,no,ユーザーが十分いないと意味がない
+ウィジェット（小・中）,widget,should,S19,no,
+Apple Watch,watch,could,S20,no,
+プレミアム購入（月額・年額）と復元,billing,must,S17,no,アプリ内課金
+広告表示（無料版）とプレミアムで非表示,billing,should,S02 S05,no,トラッキングなしの広告を検討
+記録のエクスポート・医師に見せる画面,review,could,,no,元アプリにない改善案（レビューの要望を元に）
+画面のスクショ共有（リンクなし）,share,could,,no,レビューの要望
+アカウントとバックアップ・機種変更の引き継ぎ,account,must,,no,
+健康データの同意・削除,legal,must,,no,要配慮個人情報
+医療目的でないことの明示・規約・プライバシー,legal,must,S21,no,
+気象データ提供元との契約とAPI取り込み,data,must,,no,気象業務法の確認
+コラム,content,could,S18,no,自前で書く
+頭痛ーるのキャラクター・コラム・文言・ブランド,brand,skip,,skip,規約で転載・複製禁止
+気象予報士考案の警戒レベル算出方法,forecast,skip,,skip,非公開。自前で作る
+既存ユーザーと記録データ,community,skip,,skip,
+気象データそのもの,data,skip,,skip,提供元と契約して取得する
