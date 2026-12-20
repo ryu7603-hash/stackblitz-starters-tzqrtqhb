@@ -1,0 +1,52 @@
+feature,area,priority,original,clone,notes
+Sign up with phone or email and a verification code,auth,must,yes,no,S02 F01
+Sign in / password reset,auth,must,yes,no,S01
+Age gate (13+),auth,must,yes,no,store requirement
+Unique username and profile (photo / name / bio / link),profile,must,yes,no,S09 S12
+Post photos and videos,create,must,yes,no,S06-S08 F03
+Carousel up to 20 items with one aspect ratio,create,must,yes,no,MacRumors 2024
+Aspect ratio choice and crop (1:1 / 4:5 / landscape),create,must,yes,no,S06
+Caption with hashtags and @mentions,create,must,yes,no,S08
+Background upload with progress and retry,create,must,yes,no,S03 top bar
+Home feed of followed accounts (infinite scroll),feed,must,yes,no,S03 F02
+Like (double tap and heart),feed,must,yes,no,
+Comments with threaded replies,feed,must,yes,no,S05 F04
+Follow / unfollow,social,must,yes,no,F05
+Private account with follow requests,social,must,yes,no,S10 S14
+Profile grid (3:4),profile,must,yes,no,S09 S10
+Followers / following lists,profile,must,yes,no,S11
+Search accounts,discover,must,yes,no,S13
+Notifications: likes / comments / follows / mentions,notifications,must,yes,no,S14
+Push notifications,notifications,must,yes,no,APNs / FCM
+Block / report (UGC store requirement),safety,must,yes,no,F08 App Store and Play require it
+Save posts,feed,should,yes,no,S15 F07
+Saved collections,feed,should,yes,no,
+Share sheet: copy link / share externally,feed,should,yes,no,S18
+Edit / delete / archive own post,create,should,yes,no,S17 F09
+Hide like count / turn off comments,create,should,yes,no,S08
+Filters and basic adjustments,create,should,yes,no,S07
+Tag people in photos,create,should,yes,no,
+Location on posts,create,should,yes,no,
+Hashtag and location search,discover,should,yes,no,S13
+Close Friends audience for posts,social,should,yes,no,F10
+Restrict / mute,safety,should,yes,no,
+Reposts with profile tab,social,should,yes,no,2025 feature
+Like on comments,feed,should,yes,no,
+Moderation queue for reports (admin),safety,should,no,no,not visible in the original UI: needed to operate
+Explore grid of suggested posts,discover,could,yes,no,simple popularity ranking first
+Suggested posts mixed into the feed,feed,could,yes,no,
+Suggested accounts for new users,social,could,yes,no,F01
+Find friends from contacts,social,could,yes,no,
+"You're all caught up" marker,feed,could,yes,no,
+Video autoplay muted in feed,feed,could,yes,no,
+Account deletion in app,account,could,yes,no,promote to must before store submission (Apple requires it)
+Multi-tenant / white-label for customers,platform,could,no,no,needed to sell to other companies
+Instagram's users and social graph,network,could,yes,skip,the network cannot be copied
+Instagram's posts and licensed music library,content,could,yes,skip,owned or licensed content
+Meta recommendation and ad targeting algorithms,feed,could,yes,skip,owned by Meta
+Meta Accounts Center / Facebook / Threads cross-posting,integrations,could,yes,skip,partner ecosystem
+Ads network and Shopping checkout,monetization,could,yes,skip,partner deals
+Meta Verified identity checks,account,could,yes,skip,regulated identity process
+Reels,video,could,yes,skip,outside the chosen slice
+Stories / Notes,stories,could,yes,skip,outside the chosen slice
+Direct messages,dm,could,yes,skip,outside the chosen slice
