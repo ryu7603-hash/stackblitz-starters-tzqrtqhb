@@ -1,0 +1,50 @@
+feature,area,priority,original,clone,notes
+Sign up / sign in,auth,must,yes,no,S02
+Project list with create / open / rename / delete,projects,must,yes,no,S03 F02
+Aspect ratio presets (16:9 / 9:16 / 1:1),projects,must,yes,no,S03
+Autosave of project state,projects,must,yes,no,S04
+Upload video / image / audio with progress,media,must,yes,no,S05 resumable for large files
+Thumbnail strip and audio waveform generation,media,must,yes,no,S06
+Preview player synced to the timeline,editor,must,yes,no,S04 hard part 1
+Multi-track timeline (video / text / audio),editor,must,yes,no,S06
+Drag clips onto and around the timeline with snapping,editor,must,yes,no,S06
+Trim clip edges,editor,must,yes,no,S06
+Split at playhead,editor,must,yes,no,F03
+Delete with ripple (close the gap),editor,must,yes,no,F03
+Undo / redo,editor,must,yes,no,
+Timeline zoom and scroll,editor,must,yes,no,
+Text overlays with font / size / color / position,text,must,yes,no,S08
+Background music and audio tracks with volume,audio,must,yes,no,S09
+Clip volume and mute,audio,must,yes,no,S07
+Export MP4 up to 1080p,export,must,yes,no,S12 S13 F01
+Export progress and download,export,must,yes,no,S13
+Subscription plans (Stripe),billing,must,yes,no,S15 F07
+Speed control,editor,should,yes,no,S07 F06
+Transitions between clips,effects,should,yes,no,S10 F05
+Fade in / out (video and audio),effects,should,yes,no,
+Filters and color adjustments,effects,should,yes,no,S10
+Transform on canvas (move / scale / rotate),editor,should,yes,no,S04
+Overlay track (picture in picture),editor,should,yes,no,
+Text styles (stroke / shadow / background) and in/out animations,text,should,yes,no,S08
+Auto captions from speech (Japanese first),captions,should,yes,no,S11 F04 Whisper or similar
+Caption editing and styling,captions,should,yes,no,S11
+Keyboard shortcuts,editor,should,yes,no,
+Export 4K / 60fps for paid plans,export,should,yes,no,S12
+Watermark on free plan exports,billing,should,yes,no,
+Storage quota per plan,billing,should,yes,no,S16
+Pro-locked presets and upgrade prompts,billing,should,yes,no,S10 S15
+Stickers,effects,could,yes,no,own or licensed assets only
+Templates (replace media in a preset project),templates,could,yes,no,S14 F08 own templates only
+Share to TikTok / YouTube from export,export,could,yes,no,official APIs
+Keyframe animation,editor,could,yes,no,
+Chroma key,effects,could,yes,no,
+Background removal for video,ai,could,yes,no,public models
+Auto edit / highlight from clips (AI credits),ai,could,yes,no,
+AI credit ledger,billing,could,yes,no,
+Relink missing media,projects,could,yes,no,F02 edge
+CapCut music / sound effect / stock library,content,could,yes,skip,licensed or owned content
+CapCut templates fonts and stickers,content,could,yes,skip,owned by CapCut
+TikTok direct integration and trend feeds,integrations,could,yes,skip,ByteDance ecosystem
+CapCut's own AI models,ai,could,yes,skip,use public models or APIs instead
+Photo editor / AI video generation / team spaces,scope,could,yes,skip,outside the chosen slice
+Mobile and desktop apps,platform,could,yes,skip,web only for this slice
