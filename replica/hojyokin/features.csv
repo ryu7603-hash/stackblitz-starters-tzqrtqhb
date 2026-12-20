@@ -1,0 +1,46 @@
+feature,area,priority,original,clone,notes
+補助金一覧（カード・件数表示）,search,must,S02,no,
+並び替え（新着・締切が近い・金額が高い）,search,must,S02,no,
+都道府県で絞り込み,search,must,S02,no,パネル中身は推定
+市区町村で絞り込み,search,should,S02 S04,no,
+目的・対象経費・対象者タグで絞り込み,search,must,S02 S03,no,
+キーワード検索,search,must,S02,no,
+公募ステータス（公募予定・公募中・終了）,data,must,S02 S03,no,締切日から自動判定する（元サイトは締切切れが公募中のまま残る）
+ページ送り,search,must,S02,no,
+補助金詳細ページ（全項目）,detail,must,S03,no,
+公式公募ページへのリンクと注意書き,detail,must,S03,no,
+詳細から相談へのCTA,detail,must,S03,no,
+おすすめ補助金（同地域・同目的）,detail,should,S03,no,
+地域別ランディングページ,seo,should,S04,no,県×市区町村
+専門家トップ（エリア・士業種・分野・お悩み）,experts,must,S05,no,
+専門家一覧と詳細（記事型プロフィール）,experts,must,S06,no,
+専門家への問い合わせ,experts,must,S06,no,
+無料相談フォーム（補助金名の自動入力）,inquiry,must,S07,no,
+相談フォームのバリデーションとスパム対策,inquiry,must,S07,no,honeypot＋レート制限
+送信完了画面と自動返信メール,inquiry,must,S08,no,
+相談の士業への振り分け（地域・分野）,inquiry,should,S07,no,元サイトは担当者が手で対応
+個人情報の第三者提供への同意,inquiry,must,S07,no,士業に渡す前提
+会員登録・ログイン,account,should,S10 S11,no,
+新着メール（メルマガ）,account,should,S10,no,
+条件を保存して新着通知,account,could,S12,no,推定機能
+お気に入り補助金,account,could,S12,no,推定機能
+締切が近い保存補助金のリマインド,account,could,S12,no,元サイトにない改善案
+コラム一覧・記事,content,should,S09,no,
+コラムのタグ・目的・業種・地域分類,content,should,S09,no,
+士業ブログ（士業が記事を書く）,content,could,S05 S09,no,
+士業の掲載申込と月額課金,pro,should,S13,no,紹介料ではなく掲載料モデル
+士業管理画面（プロフィール・記事・問い合わせ）,pro,should,S14,no,
+運営の管理画面（補助金の登録・編集・終了化）,admin,must,,no,原画面なし。運営に必須
+jGrants公開APIから国の補助金を取り込み,data,must,,no,一次データ源
+自治体補助金の手入力・取り込みワークフロー,data,must,,no,
+締切切れの自動終了化,data,must,,no,
+SEO（構造化データ・サイトマップ・パンくず）,seo,must,,no,
+スマホ対応,ui,must,all,no,
+はじめての方ページ,content,could,S15,no,
+利用規約・プライバシー・運営会社,legal,must,S16,no,
+無料診断（質問に答えて候補を出す）,search,could,,no,規約に名前だけあり。画面は未確認
+元サイトの補助金データ・コラム・専門家情報,data,skip,,skip,規約7条①で複製禁止。自前で集める
+掲載士業のネットワーク,pro,skip,,skip,相手との契約。自分で集める
+顧問サービス・電話相談所,service,skip,,skip,人が動く別事業
+申請書類の作成代行,service,skip,,skip,行政書士の独占業務。運営者はやらない
+ブランド名・ロゴ・コピー・見た目,brand,skip,,skip,
