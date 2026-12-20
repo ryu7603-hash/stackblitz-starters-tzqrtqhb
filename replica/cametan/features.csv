@@ -1,0 +1,37 @@
+feature,area,priority,original,clone,notes
+トップ（ピックアップ・都道府県・カテゴリ・ランキング・新規）,browse,must,S01,no,
+都道府県ページ,browse,must,S02,no,
+市区町村ページ,browse,must,S03,no,
+カテゴリ一覧（14種類）,browse,must,S04,no,
+特集ページ（季節・テーマ）,browse,should,S05,no,
+海外のカメラ,browse,could,S09,no,
+カメラ詳細（属性表・紹介文）,camera,must,S06,no,紹介文は自分で書く
+配信元への外部リンク（クリック計測つき）,camera,must,S06,no,
+YouTube の公式埋め込み表示,camera,could,S06,no,元サイトにない改善案。埋め込み許可のものだけ
+付近のカメラ（座標から距離）,camera,must,S06,no,
+関連カメラ（同カテゴリ）,camera,should,S06,no,
+地図で探す,browse,should,,no,元サイトは座標のみ。地図表示は改善案
+現在地の近くのカメラ,browse,could,,no,改善案
+詳細検索（都道府県・映像種別・カテゴリ）,search,should,S07,no,元は一時停止中
+キーワード検索,search,should,,no,
+アクセスランキング（過去30分 Top20）,ranking,must,S08,no,
+都道府県別ランキング,ranking,should,S02,no,
+ボット除外,ranking,must,S08,no,
+ピックアップ（時事・災害）の手動設定,editorial,must,S01,no,
+新規登録サイトの表示,browse,should,S01,no,
+サイト登録フォーム（URL・コメント・スパム対策）,submission,must,S10,no,
+登録申請の確認と掲載（管理画面）,admin,must,S13,no,
+カメラの登録・編集・停止（管理画面）,admin,must,S13,no,
+リンク切れ・配信停止の定期チェック,admin,must,S13,no,負荷をかけない頻度で
+配信元の利用条件チェック欄,admin,must,S13,no,
+削除依頼の窓口,legal,must,S11,no,
+お問い合わせ,support,should,S11,no,
+このサイトについて・プライバシーポリシー,legal,must,S12,no,
+お気に入り（ブラウザ保存）,user,could,,no,改善案
+SEO（静的生成・パンくず・構造化データ・サイトマップ）,seo,must,,no,
+CDN とアクセス集中対策,infra,must,,no,災害時
+スマホ対応・PWA,ui,must,all,no,
+広告枠,monetize,should,,no,
+カメ探のカメラリスト・分類・紹介文・地域解説,data,skip,,skip,自分で集めて書く
+カメラ映像の録画・再配信,media,skip,,skip,配信元の権利。リンクで送る
+ブランド名・見た目,brand,skip,,skip,
