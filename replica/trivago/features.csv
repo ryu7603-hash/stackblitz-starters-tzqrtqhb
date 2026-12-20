@@ -1,0 +1,45 @@
+feature,area,priority,original,clone,notes
+Destination autocomplete (city / area / station / hotel),search,must,yes,no,S01
+Date range picker,search,must,yes,no,S01
+Guests and rooms,search,must,yes,no,S01
+Search results list with hotel cards,results,must,yes,no,S02 F01
+Lowest price with provider name on each card,results,must,yes,no,S02
+Sort: recommended / price / rating / distance,results,must,yes,no,S02
+Filters: price range / rating / star / free cancellation / breakfast,results,must,yes,no,S02 F03
+Loading skeleton while prices arrive,results,must,yes,no,
+Empty state with a hint to loosen filters,results,must,yes,no,
+Per-provider price comparison for a hotel,compare,must,yes,no,S04
+Click-out to provider with dates and guests carried over (affiliate link),compare,must,yes,no,S06 revenue
+Click-out logging,analytics,must,yes,no,ClickOut
+Hotel detail page (photos / address / amenities / times),hotel,must,yes,no,S05 within API terms
+At least two price providers (Rakuten Travel + one more),data,must,no,no,without two it is not a comparison
+Hotel matching across providers,data,must,no,no,hard part 2
+Price cache with freshness limits per API terms,data,must,no,no,
+Ad / PR disclosure and how ranking works,compliance,must,yes,no,S11 stealth marketing rules
+Map view with price pins,results,should,yes,no,S03 F02
+Aggregated rating index,hotel,should,yes,no,only if provider terms allow
+Per-night vs total price toggle,results,should,yes,no,
+Badges: free cancellation / breakfast on offer rows,compare,should,yes,no,
+Favorites without login (device),saved,should,yes,no,S07
+Side-by-side comparison of favorites,saved,should,yes,no,S07 F04
+Destination landing pages for SEO,seo,should,yes,no,S10 F06
+Recent searches,search,should,yes,no,
+Mobile-first layout,platform,should,yes,no,
+Children with ages,search,should,yes,no,
+Property type and amenity filters (onsen / parking / pets),results,should,yes,no,
+Provider status (unavailable / slow) handling,data,should,no,no,
+Price drop alerts (email),alerts,could,yes,no,S08 F05
+Account to sync favorites and alerts,account,could,yes,no,S09
+Push notifications,alerts,could,yes,no,
+Monthly price trend for a destination,seo,could,yes,no,S10
+Photo gallery fullscreen,hotel,could,yes,no,
+Map re-search on move,results,could,yes,no,
+Recommended sort weighting by conversion,results,could,yes,no,keep honest; disclose ad influence
+Admin: provider settings and manual hotel matching,admin,could,no,no,
+Niche filters (onsen-only / pet-friendly landing pages),seo,could,no,no,differentiation idea
+trivago / OTA partnerships (CPC auction / CPA deals),partners,could,yes,skip,partner deals
+Mobile-only rates,partners,could,yes,skip,provider deals
+trivago's property database / photos / reviews / rating index values,content,could,yes,skip,owned by trivago or providers
+Scraping prices from trivago or booking sites,data,could,yes,skip,terms violation; official APIs only
+Hotel-paid listings (Business Studio),partners,could,yes,skip,outside the chosen slice
+trivago brand name / logo / slogan,brand,could,yes,skip,owned by trivago
