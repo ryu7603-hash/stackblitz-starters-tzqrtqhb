@@ -1,17 +1,17 @@
 feature,area,priority,original,clone,notes
 アカウント作成（Google・Apple・メール）,account,must,S01,no,
 位置情報・写真・通知の許可フロー,onboarding,must,S01,no,拒否時の案内
-GPS 記録（バックグラウンド・一時停止・終了）,track,must,S03,no,
+GPS 記録（バックグラウンド・一時停止・終了）,track,should,S03,no,方針: 記録は任意。後から作るが主役
 種目の選択,track,must,S03 S04,no,
-記録中のリアルタイム統計と地図,track,must,S03,no,
-記録中の写真撮影,track,should,S03,no,普段のカメラでもよい
-オフラインでの記録と後からアップロード,track,must,S03,no,
-GPS の飛び・欠けの補正,track,must,S03,no,
+記録中のリアルタイム統計と地図,track,could,S03,no,方針: 記録は任意。後から作るが主役
+記録中の写真撮影,track,could,S03,no,普段のカメラでもよい 方針: 記録は任意。後から作るが主役
+オフラインでの記録と後からアップロード,track,should,S03,no,方針: 記録は任意。後から作るが主役
+GPS の飛び・欠けの補正,track,should,S03,no,方針: 記録は任意。後から作るが主役
 記録の保存（名前・公開範囲）,track,must,S04,no,
 GPX・FIT・TCX の取り込み,import,must,S12,no,
 外部トラッカー連携（Garmin・Apple ヘルスケアなど）,import,should,S12,no,各社の審査が必要
 過去のアクティビティの一括取り込み,import,could,S12,no,元は Plus
-写真の自動候補（撮影時刻で絞り込み）,media,must,S05,no,
+写真の自動候補（撮影時刻で絞り込み）,media,must,S05,no,方針: 記録は任意。後から作るが主役
 写真をルート上の地点に自動配置,media,must,S05,no,時刻（＋位置）で
 位置なし写真の手動配置,media,must,S06,no,
 写真の位置修正,media,must,S06,no,元アプリで反映されない不具合報告あり
@@ -49,3 +49,13 @@ Vantor のフォトリアル 3D マップ,data,skip,,skip,ライセンス素材�
 Relive の音楽ライブラリ,media,skip,,skip,ライセンス曲
 Relive のユーザーとフィード・トラッカー提携,network,skip,,skip,
 Relive の公開 API,data,skip,,skip,新規パートナー募集停止。データ源にしない
+日付を選んで後から作る（記録スタート不要）,light,must,,no,差別化の中心
+写真の撮影時刻と位置（EXIF）から行程を復元,light,must,,no,写真の許可だけで動く
+Google マップ タイムラインの書き出しファイル取り込み,light,should,,no,Android は設定から JSON で書き出せる。iPhone は未確認
+道路・線路・航路に沿わせる補正（マップマッチング）,light,must,,no,点が粗いデータを動画にできる線にする
+移動手段の推定と乗り物区間の演出（電車・車・飛行機）,light,should,,no,旅行向け
+常時位置情報を使わない初期設定,light,must,,no,許可は写真のみ。位置は任意
+軽量記録モード（大きく動いた時と滞在だけ記録）,light,could,,no,常時許可が必要。任意で有効化
+記録時の間引き（止まっている時は記録頻度を下げる）,light,should,,no,記録する場合の電池対策
+動画の描画は端末でなくサーバーかWebで,light,must,,no,端末の電池を使わない
+写真の位置の解析は端末内で行い、送るのは間引いたルートだけ,light,should,,no,プライバシー
