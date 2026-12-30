@@ -1,0 +1,51 @@
+feature,area,priority,original,clone,notes
+アカウント作成（Google・Apple・メール）,account,must,S01,no,
+位置情報・写真・通知の許可フロー,onboarding,must,S01,no,拒否時の案内
+GPS 記録（バックグラウンド・一時停止・終了）,track,must,S03,no,
+種目の選択,track,must,S03 S04,no,
+記録中のリアルタイム統計と地図,track,must,S03,no,
+記録中の写真撮影,track,should,S03,no,普段のカメラでもよい
+オフラインでの記録と後からアップロード,track,must,S03,no,
+GPS の飛び・欠けの補正,track,must,S03,no,
+記録の保存（名前・公開範囲）,track,must,S04,no,
+GPX・FIT・TCX の取り込み,import,must,S12,no,
+外部トラッカー連携（Garmin・Apple ヘルスケアなど）,import,should,S12,no,各社の審査が必要
+過去のアクティビティの一括取り込み,import,could,S12,no,元は Plus
+写真の自動候補（撮影時刻で絞り込み）,media,must,S05,no,
+写真をルート上の地点に自動配置,media,must,S05,no,時刻（＋位置）で
+位置なし写真の手動配置,media,must,S06,no,
+写真の位置修正,media,must,S06,no,元アプリで反映されない不具合報告あり
+動画クリップの追加,media,should,S05,no,
+写真枚数の上限（無料10・有料100）,media,should,S05,no,
+3D 地形の上をカメラが飛ぶ動画の生成,video,must,S07 S08,no,一番重い。先に試作
+写真地点で止まって写真を見せる演出,video,must,S08,no,
+最後に統計（距離・時間・標高・速度）を表示,video,must,S08,no,
+動画のテーマ色,video,should,S06,no,
+動画の速度調整,video,could,S06,no,元は Plus
+HD 書き出し,video,should,S08,no,元は Plus
+BGM（ロイヤリティフリー）,video,should,S06,no,SNS 配布まで許諾された音源のみ
+エンドクレジットの有無,video,could,S06,no,
+生成の進捗表示と完了通知,video,must,S07,no,
+生成の優先処理,video,could,S07,no,元は Plus
+インタラクティブ 3D ルート（自分で動かす）,video,should,S09,no,Web で先に作ると安い
+アクティビティ詳細（動画・統計・写真）,activity,must,S08,no,
+ホーム（プロフィールカード・マイアクティビティ・未シェアの促し）,home,must,S02,no,
+全アクティビティの地図表示,home,should,S13,no,
+動画の端末保存と SNS シェア,share,must,S10,no,
+共有リンクの Web 視聴ページ,share,must,S11,no,
+公開範囲（非公開・友達・公開）,privacy,must,S04 S19,no,
+開始・終了地点のぼかし（プライバシーゾーン）,privacy,must,,no,自宅がばれないように
+統計タブ（期間集計）,stats,could,S14,no,
+トロフィー・チャレンジ,engage,could,S15,no,
+友達・フォロー・フィード・いいね・コメント,social,could,S16,no,
+年間まとめ動画,engage,could,S17,no,
+サブスク購入（月額・年額・無料体験・復元）,billing,must,S18,no,
+設定（単位・公開範囲の初期値・連携・アカウント削除）,settings,must,S19,no,
+地図・地形・衛星タイルの提供元との契約,data,must,,no,動画書き出しの可否を確認
+地図クレジット表示,legal,must,S08 S11,no,
+規約・プライバシーポリシー,legal,must,S19,no,
+Relive のブランド・ロゴ・動画テンプレート,brand,skip,,skip,
+Vantor のフォトリアル 3D マップ,data,skip,,skip,ライセンス素材。Relive 内の個人利用のみ
+Relive の音楽ライブラリ,media,skip,,skip,ライセンス曲
+Relive のユーザーとフィード・トラッカー提携,network,skip,,skip,
+Relive の公開 API,data,skip,,skip,新規パートナー募集停止。データ源にしない
