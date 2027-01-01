@@ -13,6 +13,11 @@ AIは何も設定しないと、当たり障りのない一般論を返しがち
 | [`claude.md`](./claude.md) | Claude の個人設定に貼る文章と貼る場所 |
 | [`test-prompts.md`](./test-prompts.md) | 設定が効いているか確かめるテスト質問と採点表 |
 
+## スマホでコピーするとき
+
+貼り付け用の文章は Google ドキュメント「[AIプロ回答 設定文（コピー用）](https://docs.google.com/document/d/1ZIvr6LQO6XmZi1y44xGrzpn7tkXFtsxgf4mAMpSv4pM/edit)」にもまとめてあります（本人のドライブ内・非公開）。
+型を変えたときは、このフォルダを直したあとでこのドキュメントも更新します。
+
 ## 手順
 
 1. `chatgpt.md` / `gemini.md` / `claude.md` を開き、コードブロックの中身をそれぞれのAIの設定画面に貼る
