@@ -1,0 +1,43 @@
+feature,area,priority,original,clone,notes
+Sign up with age gate (13+),onboarding,must,yes,no,S01
+Camera / microphone / notification permissions with explanations,onboarding,must,yes,no,S02
+Hourly notification prompts,prompts,must,yes,no,F01 hard part 1
+Notification quiet hours,prompts,must,no,no,needed for minors and sleep
+Fast camera launch from the notification,camera,must,yes,no,S05
+2-second recording with progress ring,camera,must,yes,no,S05
+Front / back camera switch,camera,must,yes,no,
+No camera-roll uploads (capture only),camera,must,yes,no,the original's core rule
+Short caption with character limit,camera,must,yes,no,S06
+Time stamp on each clip,camera,must,yes,no,
+Upload queue with retry when offline,camera,must,no,no,
+Create a log (group) / solo log,logs,must,yes,no,F03 F04
+Invite link to join a log,logs,must,yes,no,S10
+Today's view: hours x members grid,logs,must,yes,no,S04
+Daily vlog playback (clips in order),vlog,must,yes,no,S07 F02
+Leave log / remove member,safety,must,yes,no,S11 F06
+Block and report,safety,must,yes,no,store requirement for social apps
+Account deletion,account,must,yes,no,Apple requires it
+Archive by date (calendar),archive,should,yes,no,S08 F05
+Export a daily vlog to the camera roll,export,should,yes,no,S09
+Share exported vlog to other apps,export,should,yes,no,
+Multi-member room vlog (side by side),vlog,should,yes,no,
+Timer recording,camera,should,yes,no,
+Jump-cut recording,camera,should,yes,no,
+Left-handed camera layout,camera,should,yes,no,from reviews
+Approve new members (invite link safety),safety,should,no,no,
+New-clip indicators,logs,should,yes,no,
+Readable time stamp on bright video,camera,should,no,no,review complaint
+Optional auto-save to camera roll,export,should,no,no,review request
+Android: warn about Google Photos auto-sync,privacy,should,no,no,third-party guide warning
+Encrypted media storage,privacy,should,yes,no,start server-side; E2E later
+Export several days at once,export,could,no,no,review request
+Same date across years view,archive,could,no,no,review request
+Default camera mode setting,camera,could,no,no,review request
+Log icon and name,logs,could,yes,no,
+Notification frequency choice,prompts,could,no,no,
+Late capture window for missed prompts,prompts,could,no,no,
+End-to-end encryption,privacy,could,yes,no,only claim it if truly built
+setlog users and friend network,network,could,yes,skip,cannot be copied
+setlog name / logo / tagline / UI look,brand,could,yes,skip,owned by New Chat
+setlog's E2E encryption implementation,privacy,could,yes,skip,private; use public protocols
+Other BeReal-style apps' designs and names,brand,could,no,skip,owned by others

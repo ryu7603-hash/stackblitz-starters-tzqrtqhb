@@ -1,0 +1,41 @@
+feature,area,priority,original,clone,notes
+Sign up / sign in with email or Google,auth,must,yes,no,S13
+Text-to-image generation,generate,must,yes,no,S02 F01
+Image-to-video generation,generate,must,yes,no,S03 F02
+Text-to-video generation,generate,must,yes,no,S03
+Model picker with families and versions,generate,must,yes,no,S04 start with 2-3 models via Replicate or fal
+Settings: aspect ratio / resolution / duration,generate,must,yes,no,per-model params_schema
+Reference image upload,generate,must,yes,no,S02 S03
+Credit cost shown on the Generate button before confirming,credits,must,yes,no,
+Async job status: queued / running / done / failed,generate,must,yes,no,polling or webhook
+Automatic credit refund on failed generation,credits,must,yes,no,
+Assets library of every generation,library,must,yes,no,S05 /asset/all
+Asset detail with prompt and settings,library,must,yes,no,S06
+Download output,library,must,yes,no,
+Credit balance in the header and account menu,credits,must,yes,no,S07
+Subscription plans with monthly credits (Stripe),billing,must,yes,no,S11 F05
+Copy outputs to own storage (provider URLs expire),infra,must,yes,no,API docs: outputs kept at least 7 days
+Batch size 1-4 charged per output,generate,should,yes,no,
+Recreate from a past generation,library,should,yes,no,F03
+One-time credit packs with expiry,billing,should,yes,no,S14 F04 90-day expiry
+Credit usage history (ledger),credits,should,yes,no,S09 F06
+Credit spend order: subscription first then soonest-expiring,credits,should,yes,no,
+Monthly / annual billing toggle,billing,should,yes,no,
+Visible watermark on the free plan,billing,should,yes,no,
+Parallel generation limits per plan,generate,should,yes,no,
+Model access locked by plan,billing,should,yes,no,
+Delete asset,library,should,yes,no,
+Auto-Refill credits below a threshold,billing,could,yes,no,
+Promocodes,billing,could,yes,no,
+Public profile with published works,social,could,yes,no,S12 F07
+Follow and like,social,could,yes,no,
+Concurrency Boost purchase,billing,could,yes,no,
+Public API for developers,platform,could,yes,no,
+Image upscaler,tools,could,yes,no,
+Team plans with seats,billing,could,yes,no,
+Higgsfield's own models (Soul / Popcorn / DOP / Genjutsu),models,could,yes,skip,proprietary trained models; use public models through official APIs
+Exclusive or early-access partner models,models,could,yes,skip,partner deals are not a feature
+Unlimited generations on costly models,billing,could,yes,skip,needs partner pricing; revisit pricing in replica-entrepreneur
+Community / Contests / Arena / Creative Partners,social,could,yes,skip,their network and users
+Studios (Cinema / Marketing / Anime / Lipsync ...),studios,could,yes,skip,outside the chosen slice
+Higgsfield brand / model names / example media,brand,could,yes,skip,owned by Higgsfield

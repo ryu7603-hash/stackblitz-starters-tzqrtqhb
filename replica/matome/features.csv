@@ -1,0 +1,46 @@
+feature,area,priority,original,clone,notes
+Boards and thread list sorted by momentum,bbs,must,yes,no,S01 S02 own BBS is the content source
+Create thread and post replies (anonymous name / mail / body),bbs,must,yes,no,S03 F04
+Reply numbers / daily poster ID / anchors >>n with popup,bbs,must,yes,no,S03
+Thread closes at 1000 replies,bbs,must,yes,no,
+Post rate limiting and NG words,bbs,must,yes,no,anti-spam
+Admin sign in,admin,must,yes,no,
+Article editor: pick replies from a thread,editor,must,yes,no,S05 F01
+Per-reply color / size / bold,editor,must,yes,no,S05
+Masking personal info in a reply (no other edits),editor,must,yes,no,edits beyond masking are not allowed
+Live preview in the editor,editor,must,yes,no,S05
+Title / category / thumbnail / read-more position,editor,must,yes,no,
+Draft / scheduled / published / hidden,editor,must,yes,no,S06
+Auto link to the source thread,editor,must,yes,no,
+Public article list with pagination,public,must,yes,no,S10
+Article page with styled replies and anchor popups,public,must,yes,no,S11 F02
+Related articles,public,must,yes,no,S11 the main way readers move between pages
+Category pages,public,must,yes,no,S13
+RSS feed with thumbnails,public,must,yes,no,S16 for antenna sites
+Mobile-friendly layout,public,must,yes,no,
+Reader comments,public,should,yes,no,S12 F03
+Comment moderation and IP blocking,admin,should,yes,no,S08 F05
+Popularity ranking (daily / weekly / monthly),public,should,yes,no,S14
+Page view counting,analytics,should,yes,no,
+Ad slot settings (top / in-article / bottom / sidebar),monetization,should,yes,no,S09
+PR label on sponsored articles (stealth marketing rules),compliance,should,yes,no,
+Partner RSS block (other sites' new posts),public,should,yes,no,S10 S11 needs agreements with partners
+Search,public,should,yes,no,S15
+Tags,editor,should,yes,no,
+Select replies connected by anchors in one click,editor,should,yes,no,
+Images and video embeds in replies,editor,should,yes,no,
+Takedown request form and contact page,compliance,should,yes,no,S17 F06
+Dashboard with trending threads as candidates,admin,should,yes,no,S04
+Multi-tenant sites with subdomains,platform,could,no,no,S18 F07 needed to sell as SaaS
+Custom domains,platform,could,no,no,
+Theme picker,platform,could,yes,no,
+Subscription billing for site owners,billing,could,no,no,
+Auto-post new articles to X,integrations,could,yes,no,official API
+OGP image generation for articles,public,could,yes,no,
+Reply highlight presets (color schemes),editor,could,yes,no,
+Daily IP hash rotation for poster IDs,bbs,could,yes,no,
+5ch or other boards' posts as content,content,could,yes,skip,rights and 5ch reposting rules
+Existing matome sites' articles / designs / names,content,could,yes,skip,owned by those sites
+Existing antenna / mutual RSS networks,network,could,yes,skip,other operators' traffic network
+Auto-scraping other sites to generate articles,editor,could,yes,skip,terms violations and rights risk
+Fabricated replies / sockpuppet posting / stealth marketing,editor,could,yes,skip,prohibited and illegal under stealth marketing rules

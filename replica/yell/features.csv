@@ -1,0 +1,36 @@
+feature,area,priority,original,clone,notes
+企業・プログラム作成（期間・回数・テーマ）,hr,must,S03,no,
+社員の招待（メール・CSV）,hr,must,S03,no,
+人事ダッシュボード（実施率・満足度）,hr,must,S04,no,会話内容は出さない
+組織レポート（匿名集計・PDF）,hr,should,S05,no,最小人数未満は非表示
+社員の登録と守秘の同意,player,must,S06,no,
+事前アンケート（希望時間帯・テーマ・サポーター希望）,player,must,S07,no,
+社員ホーム（次回予定・担当プロフィール）,player,must,S08,no,
+担当サポーターの交代申請,player,should,S08,no,
+ビデオ通話（外部会議URLの発行）,session,must,S09,no,Zoom/Meet 連携。自前通話は could
+セッション後アンケート（社員・サポーター）,session,must,S10,no,
+日程調整・変更・キャンセル,session,must,S11,no,キャンセル期限
+リマインド（メール・前日と直前）,session,must,S11,no,
+カレンダー連携（Google・Outlook）,session,should,S11,no,
+次回までのアクションメモ,session,could,S10,no,
+サポーター応募と説明会予約,supporter,must,S12,no,
+サポーター審査・契約（業務委託）,supporter,must,S12 S16,no,
+トレーニング講座と修了管理,supporter,should,S13,no,修了でセッション解禁
+担当人数と活動時間帯の設定,supporter,must,S14,no,0〜6名以上
+サポーターホーム（担当一覧・予定・未回答アンケート）,supporter,must,S15,no,
+報酬明細と月次振込データ,supporter,must,S16,no,累計時間で単価が変わる
+自動マッチング候補（時間帯・テーマ・上限）,ops,must,S17,no,ルールベースから
+手動マッチング・上書き,ops,must,S17,no,
+マッチングの機械学習,ops,could,S17,no,データが溜まってから
+深刻な相談のアラートとエスカレーション,ops,must,S18,no,専門機関へつなぐ手順
+運営の管理画面（企業・社員・サポーター・セッション）,ops,must,,no,
+ロール別権限（人事・社員・サポーター・運営）,platform,must,,no,
+企業向けLP・事例・資料DL・問い合わせ,marketing,should,S01,no,
+導入前の体験セッション予約,marketing,could,S02,no,
+集合研修の管理,service,could,,no,範囲外の別サービス
+スマホ対応,ui,must,all,no,
+プライバシーポリシー・情報セキュリティ方針・特商法表記,legal,must,,no,
+エールのサポーターと導入企業,network,skip,,skip,自分で集める
+NRI共同開発のマッチングモデル,ops,skip,,skip,非公開。自前で作る
+研修プログラム・書籍・事例文・指標の文言,content,skip,,skip,著作物
+ブランド名・ロゴ・見た目,brand,skip,,skip,

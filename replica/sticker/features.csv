@@ -1,0 +1,36 @@
+feature,area,priority,original,clone,notes
+Pack list with tray icon / name / preview,browse,must,yes,no,S02
+Pack detail with sticker grid,browse,must,yes,no,S03
+Add to WhatsApp via ContentProvider and intent,whatsapp,must,yes,no,S05 F01 official spec
+Added-to-WhatsApp state on packs,whatsapp,must,yes,no,
+WhatsApp not installed / outdated handling,whatsapp,must,yes,no,
+Packs that pass the WhatsApp spec (3-30 / 512x512 WebP / size limits),content,must,yes,no,
+Tray icon 96x96 under 50KB,content,must,yes,no,
+1-3 emojis per sticker,content,must,yes,no,required by WhatsApp
+Original artwork (own or licensed) for all packs,content,must,yes,no,the main cost
+Sticker preview (enlarge),browse,must,yes,no,S04
+Banner ads,monetization,must,yes,no,
+Ad consent (UMP) where required,compliance,must,no,no,S01
+Privacy policy page and accurate Play data safety form,compliance,must,yes,no,original's declaration looks inconsistent
+Bilingual UI (Japanese / English),platform,must,yes,no,
+Share a single sticker as an image to other apps (LINE etc.),share,should,yes,no,F02 LINE only as an image
+Interstitial ads with frequency cap,monetization,should,yes,no,S06
+Native ads in lists,monetization,should,yes,no,
+Accessibility text per sticker,content,should,no,no,WhatsApp field
+Animated sticker packs,content,should,no,no,planned in the original
+Remote pack catalog (new packs without an app update),content,should,no,no,F03 weekly updates
+Offline: bundled starter packs,platform,should,yes,no,
+Rate app / contact,settings,should,yes,no,S07
+Favorites,browse,could,no,no,S08 planned in the original
+Search by emoji or tag,browse,could,no,no,S08 planned
+Seasonal packs (New Year / Halloween),content,could,yes,no,
+Sticker sounds,content,could,no,no,WhatsApp supports them
+Rewarded ads to unlock special packs,monetization,could,no,no,
+Remove-ads purchase,monetization,could,no,no,
+Sticker request form,community,could,no,no,planned in the original
+Telegram sticker set links,share,could,no,no,
+Original app's animal artwork,content,could,yes,skip,owned by the developer
+Other companies' characters / celebrities / brands,content,could,no,skip,IP infringement and Play policy
+WhatsApp / LINE names or logos in app name or icon,brand,could,no,skip,trademarks
+Direct add to LINE,share,could,no,skip,no public way to add stickers to LINE
+Original app name / icon / store text,brand,could,yes,skip,owned by the developer
