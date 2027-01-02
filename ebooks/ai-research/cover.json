@@ -1,0 +1,10 @@
+{
+  "title_lines": ["AI", "リサーチ術"],
+  "subtitle": "調べものを任せて、間違いを見抜く",
+  "tagline": "出典・日付・一次情報で確かめる",
+  "author": "しごとAIラボ",
+  "dark": "#1f4d3a",
+  "light": "#eef6f1",
+  "chips": ["出典", "日付", "一次", "比較"],
+  "output": "ai-research.epub"
+}

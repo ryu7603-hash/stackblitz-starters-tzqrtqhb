@@ -1,0 +1,10 @@
+{
+  "title_lines": ["AIで書く", "仕事の文章"],
+  "subtitle": "メール・報告書・企画書が速くなる「型」",
+  "tagline": "そのまま使える指示テンプレート付き",
+  "author": "しごとAIラボ",
+  "dark": "#3d2c5e",
+  "light": "#f3eff8",
+  "chips": ["相手", "目的", "材料", "推敲"],
+  "output": "ai-writing.epub"
+}
