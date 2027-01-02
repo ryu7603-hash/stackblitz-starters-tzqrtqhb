@@ -12,6 +12,7 @@ AIは何も設定しないと、当たり障りのない一般論を返しがち
 | [`gemini.md`](./gemini.md) | Gemini の Gem に貼る文章と作り方 |
 | [`claude.md`](./claude.md) | Claude の個人設定に貼る文章と貼る場所 |
 | [`test-prompts.md`](./test-prompts.md) | 設定が効いているか確かめるテスト質問と採点表 |
+| [`model-answers.md`](./model-answers.md) | テスト質問の模範解答。AIの答えと比べる基準 |
 
 ## スマホでコピーするとき
 
@@ -21,7 +22,7 @@ AIは何も設定しないと、当たり障りのない一般論を返しがち
 ## 手順
 
 1. `chatgpt.md` / `gemini.md` / `claude.md` を開き、コードブロックの中身をそれぞれのAIの設定画面に貼る
-2. `test-prompts.md` の質問を3つのAIに投げて採点する
+2. `test-prompts.md` の質問を3つのAIに投げ、`model-answers.md` と比べて採点する
 3. 気になる答えがあったら、どこがダメだったかを Claude Code に伝える → 正本と3つの設定文をまとめて直す
 
 ## 型を直すときのルール
